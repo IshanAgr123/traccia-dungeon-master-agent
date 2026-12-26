@@ -18,5 +18,5 @@ I chose this use case because multi-agent turn-taking combined with deterministi
 ## How to Run
 1. Clone the repository and open the project folder:
    ```bash
-   git clone [https://github.com/IshanAgr123/traccia-dungeon-master-agent.git](https://github.com/IshanAgr123/traccia-dungeon-master-agent.git)
+   git clone https://github.com/IshanAgr123/traccia-dungeon-master-agent.git
    cd traccia-dungeon-master-agent
